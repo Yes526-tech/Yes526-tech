@@ -44,12 +44,6 @@ Merhaba, ben **Yunus Emre**. Fikirleri çalışan yazılıma çeviriyorum: web s
   <img src="https://ghchart.rshah.org/58a6ff/Yes526-tech" width="95%" alt="contribution chart" />
 </p>
 
-## 🏆 Başarımlar
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Yes526-tech&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
-
 ---
 
 <p align="center">
