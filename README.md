@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020b06,50:063b24,100:15803d&height=180&section=header&text=Yunus%20Emre%20Sert&fontSize=44&fontColor=d1e7dd&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Web%20%C2%B7%20End%C3%BCstriyel%20Yaz%C4%B1l%C4%B1m&descSize=17&descAlignY=58" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020b06,50:063b24,100:15803d&height=180&section=header&text=Yunus%20Emre%20Sert&fontSize=44&fontColor=d1e7dd&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer&descSize=18&descAlignY=58" width="100%" alt="header" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3400&pause=1000&color=16A34A&center=true&vCenter=true&width=640&lines=Full-Stack+Developer+%C2%B7+Next.js+%C2%B7+Tailwind+%C2%B7+Flutter;Web+Geli%C5%9Ftirme+%26+Y%C3%B6netim+Panelleri;End%C3%BCstriyel+Yaz%C4%B1l%C4%B1m+%C2%B7+Otomasyon+%26+Mobil" alt="Typing SVG" />
