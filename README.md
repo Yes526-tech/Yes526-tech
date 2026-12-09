@@ -10,17 +10,6 @@
   <img src="https://img.shields.io/badge/Sel%C3%A7uk%20%C3%9Cniversitesi-064e3b?style=for-the-badge&logo=academia&logoColor=a7c4b5" alt="Selçuk Üniversitesi" />
 </p>
 
-## Hakkımda
-
-Merhaba, ben **Yunus Emre**. **Full-Stack Developer** olarak ağırlıklı **Next.js**, **Tailwind CSS** ve **Flutter** ile modern web ve mobil uygulamalar geliştiriyorum.
-
-- **Next.js** ve **Tailwind CSS** ile modern **web geliştirme** ve yönetim panelleri
-- **Flutter** ile cross-platform **mobil uygulamalar**
-- Üretim ve süreç takibi odaklı **endüstriyel yazılımlar**
-- Tekrarlayan işleri azaltan **otomasyon ve bot projeleri**
-
-> Projelerimin çoğu özel (private) repolarda yer alır. Detaylar için iletişime geçebilirsiniz.
-
 ## Teknolojiler
 
 <p align="center">
