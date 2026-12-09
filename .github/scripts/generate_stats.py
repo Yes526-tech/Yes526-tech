@@ -153,7 +153,7 @@ def build_wave_svg(total_year: int, days: List[Tuple[str, int, int]]) -> str:
 
     <line x1="34" y1="156" x2="786" y2="156" stroke="#0d2e1b" stroke-width="1"/>
     <text x="34" y="174" fill="#6ca383" font-size="11" font-family="Segoe UI, Ubuntu, sans-serif">
-      C# 45%  ·  TypeScript 25%  ·  Python 15%  ·  JavaScript 10%  ·  Go 3%  ·  PHP 2%
+      C#  ·  TypeScript  ·  Python  ·  JavaScript  ·  Go  ·  PHP
     </text>
     <text x="786" y="174" text-anchor="end" fill="#467259" font-size="10.5" font-family="Segoe UI, Ubuntu, sans-serif">
       Güncelleme: {now_str}
