@@ -1,0 +1,24 @@
+<svg width="1200" height="36" viewBox="0 0 1200 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="emeraldLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#052e16" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#10b981" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#4ade80" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#10b981" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#052e16" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#86efac" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="40" y1="18" x2="1160" y2="18" stroke="url(#emeraldLine)" stroke-width="1.5"/>
+  <rect x="-180" y="16.5" width="180" height="3" rx="1.5" fill="url(#pulseGrad)">
+    <animate attributeName="x" from="-180" to="1200" dur="3.6s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="600" cy="18" r="4" fill="#4ade80">
+    <animate attributeName="r" values="3.5;6;3.5" dur="2.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.75;1;0.75" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+</svg>

@@ -1,53 +1,63 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:58a6ff&height=220&section=header&text=Yunus%20Emre%20Sert&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Yaz%C4%B1l%C4%B1m%20%C2%B7%20Otomasyon%20%C2%B7%20Web&descSize=20&descAlignY=58" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:041f14,45:065f46,100:22c55e&height=210&section=header&text=Yunus%20Emre%20Sert&fontSize=50&fontColor=ecfdf5&animation=fadeIn&fontAlignY=38&desc=End%C3%BCstriyel%20Yaz%C4%B1l%C4%B1m%20%C2%B7%20Otomasyon%20%C2%B7%20Web&descSize=19&descAlignY=60" width="100%" alt="header" />
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Konum-T%C3%BCrkiye-e11d48?style=for-the-badge&logo=googlemaps&logoColor=white" />
-  <img src="https://img.shields.io/badge/Sel%C3%A7uk%20%C3%9Cniversitesi-1d4ed8?style=for-the-badge&logo=academia&logoColor=white" />
-</p>
-
-## 👋 Hakkımda
-
-Merhaba, ben **Yunus Emre**. Fikirleri çalışan yazılıma çeviriyorum: web siteleri, yönetim panelleri, fabrika ve üretim takip araçları, otomasyon botları ve harita/GIS uygulamaları geliştiriyorum.
-
-- 🏭 Üretim takibi, OEE ve fabrika simülasyonu gibi **endüstriyel yazılımlar**
-- 🌐 Modern, animasyonlu **web siteleri ve admin panelleri**
-- 🤖 Tekrarlayan işleri ortadan kaldıran **otomasyon ve bot projeleri**
-- 🗺️ **GIS ve navigasyon** tabanlı uygulamalar
-- 📚 Sürekli yeni teknoloji öğreniyorum
-
-> 🔒 Projelerimin çoğu özel (private) repolarda durur. Detay için benimle iletişime geçebilirsin.
-
-## 🛠️ Teknolojiler
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,py,go,php,postgres,html,css,sass,react,nodejs,firebase,git,github&perline=8" />
-</p>
-
-## 📈 Dil Dağılımım
-
-<p align="center">
-  <img src="https://img.shields.io/badge/C%23-45%25-9b4f96?style=for-the-badge&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-25%25-3178c6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-15%25-3776ab?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-10%25-f7df1e?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Go-3%25-00add8?style=for-the-badge&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-2%25-777bb4?style=for-the-badge&logo=php&logoColor=white" />
-</p>
-
-## 🔥 GitHub Aktivitem
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Yes526-tech&theme=tokyonight&hide_border=true" />
+  <a href="https://github.com/Yes526-tech">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=4ADE80&center=true&vCenter=true&width=720&lines=End%C3%BCstriyel+Yaz%C4%B1l%C4%B1m+%C2%B7+OEE+%C2%B7+Fabrika+Sim%C3%BClasyonu;Modern+%26+Animasyonlu+Web+Panelleri;Otomasyon+Botlar%C4%B1+%C2%B7+Veri+%C4%B0%C5%9Fleme+%C2%B7+GIS;C%23+%2F+.NET+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+Go" alt="Typing SVG" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/58a6ff/Yes526-tech" width="95%" alt="contribution chart" />
+  <img src="https://img.shields.io/badge/Konum-T%C3%BCrkiye-065f46?style=for-the-badge&logo=googlemaps&logoColor=4ade80" alt="Konum" />
+  <img src="https://img.shields.io/badge/Sel%C3%A7uk%20%C3%9Cniversitesi-064e3b?style=for-the-badge&logo=academia&logoColor=4ade80" alt="Selçuk Üniversitesi" />
+  <img src="https://img.shields.io/badge/Odak-Otomasyon%20%26%20Full--Stack-15803d?style=for-the-badge&logo=githubactions&logoColor=ffffff" alt="Odak" />
+  <img src="https://img.shields.io/badge/Durum-Aktif%20Geli%C5%9Ftirme-22c55e?style=for-the-badge&logo=statuspage&logoColor=052e16" alt="Durum" />
 </p>
-
----
 
 <p align="center">
-  <i>Birlikte bir şey inşa etmek istersen yaz. ⚡</i>
+  <img src="./assets/divider.svg" width="100%" alt="divider" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:2c5364,100:0f2027&height=120&section=footer" width="100%" alt="footer" />
+## Hakkımda
+
+Merhaba, ben **Yunus Emre**. Fikirleri çalışan, ölçeklenebilir ve hızlı yazılımlara dönüştürüyorum.
+
+| Alan | Odak Noktası |
+| :--- | :--- |
+| **Endüstriyel Sistemler** | Üretim takibi, OEE analizi, hata/hurda izleme ve fabrika simülasyonları |
+| **Modern Web & Paneller** | Animasyonlu arayüzler, yönetim panelleri ve full-stack SaaS uygulamaları |
+| **Otomasyon & Botlar** | Tekrarlayan süreçleri sıfıra indiren iş akışları ve veri otomasyonları |
+| **GIS & Harita** | Konum tabanlı analizler, navigasyon ve mekansal veri sistemleri |
+
+> Projelerimin büyük bölümü özel (private) repolarda yer alır. İş birliği veya detaylar için ulaşabilirsiniz.
+
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="divider" />
+</p>
+
+## Teknoloji Yığını
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,py,go,php,postgres,html,css,sass,react,nodejs,firebase,git,github&perline=8&theme=dark" alt="Teknolojiler" />
+</p>
+
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="divider" />
+</p>
+
+## Canlı Geliştirici Panosu ve Aktivite
+
+<p align="center">
+  <img src="./assets/live-stats.svg" width="95%" alt="Canlı Geliştirici Özeti" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Yes526-tech&background=050D0A&border=10B981&stroke=14532D&ring=22C55E&fire=4ADE80&currStreakNum=ECFDF5&sideNums=4ADE80&currStreakLabel=22C55E&sideLabels=A7F3D0&dates=6EE7B7" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="./assets/snake-green.svg" width="95%" alt="Yeşil Katkı Yılanı" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22c55e,55:065f46,100:041f14&height=120&section=footer" width="100%" alt="footer" />
+</p>
