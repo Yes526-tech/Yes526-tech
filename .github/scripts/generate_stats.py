@@ -1,6 +1,5 @@
 """Generate a minimal dark-green contribution wave SVG card."""
 
-import datetime
 import os
 import re
 import ssl
@@ -113,10 +112,9 @@ def build_wave_svg(total_year: int, days: List[Tuple[str, int, int]]) -> str:
                 f"</rect>"
             )
 
-    now_str = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
     total_fmt = f"{total_year:,}"
 
-    return f'''<svg width="820" height="190" viewBox="0 0 820 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+    return f'''<svg width="820" height="164" viewBox="0 0 820 164" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="bgDarkGreen" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#030a06"/>
@@ -128,14 +126,14 @@ def build_wave_svg(total_year: int, days: List[Tuple[str, int, int]]) -> str:
       <stop offset="100%" stop-color="#15803d" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="waveCardClip">
-      <rect x="1" y="1" width="818" height="188" rx="12"/>
+      <rect x="1" y="1" width="818" height="162" rx="12"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#waveCardClip)">
-    <rect x="1" y="1" width="818" height="188" rx="12" fill="url(#bgDarkGreen)" stroke="#14532d" stroke-width="1.2"/>
+    <rect x="1" y="1" width="818" height="162" rx="12" fill="url(#bgDarkGreen)" stroke="#14532d" stroke-width="1.2"/>
 
-    <rect x="-220" y="0" width="220" height="190" fill="url(#waveBeam)">
+    <rect x="-220" y="0" width="220" height="164" fill="url(#waveBeam)">
       <animate attributeName="x" from="-220" to="900" dur="7s" repeatCount="indefinite"/>
     </rect>
 
@@ -150,14 +148,6 @@ def build_wave_svg(total_year: int, days: List[Tuple[str, int, int]]) -> str:
     </text>
 
     {''.join(cells)}
-
-    <line x1="34" y1="156" x2="786" y2="156" stroke="#0d2e1b" stroke-width="1"/>
-    <text x="34" y="174" fill="#6ca383" font-size="11" font-family="Segoe UI, Ubuntu, sans-serif">
-      Next.js  ·  Tailwind CSS  ·  Flutter  ·  TypeScript  ·  C#  ·  Python
-    </text>
-    <text x="786" y="174" text-anchor="end" fill="#467259" font-size="10.5" font-family="Segoe UI, Ubuntu, sans-serif">
-      Güncelleme: {now_str}
-    </text>
   </g>
 </svg>
 '''

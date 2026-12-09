@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Yes526-tech/Yes526-tech/main/assets/activity-wave.svg?v=3" width="95%" alt="Katkı Haritası" />
+  <img src="https://raw.githubusercontent.com/Yes526-tech/Yes526-tech/main/assets/activity-wave.svg?v=4" width="95%" alt="Katkı Haritası" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:15803d,50:063b24,100:020b06&height=100&section=footer" width="100%" alt="footer" />
